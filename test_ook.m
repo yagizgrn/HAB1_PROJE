@@ -42,8 +42,9 @@ figure;
 
 subplot(2,1,1);
 plot(t(1:N_plot)*1e3, s(1:N_plot), 'b', 'LineWidth', 1);
+xlim([0.5 2.5]);                           % Zoom: bit 1 -> bit 0 -> bit 1 transitions and carrier periods
 xlabel('Time (ms)'); ylabel('Amplitude (V)');
-title(['OOK Signal (First 10 Bits: ' num2str(bits(1:10)) ')']);
+title(['OOK Signal (Bits 1-3: ' num2str(bits(1:3)) ', 0.5-2.5 ms)']);
 grid on;
 
 subplot(2,1,2);
